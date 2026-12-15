@@ -2,6 +2,7 @@
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
 <div align="right"><sub>Data through 2026-12-15 18:58 Asia/Taipei</sub></div>
+<div align="right"><sub>Service ends on 2026-12-29 18:45 Asia/Taipei. <a href="https://pk-blog-api.codemefinn.workers.dev/billing/subscribe">Subscribe here</a></sub></div>
 
 ### Site loads · last 28 days
 
