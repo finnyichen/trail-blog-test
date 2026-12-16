@@ -1,14 +1,10 @@
 {
   "window": {
-    "start": "2026-11-18",
-    "end": "2026-12-15",
+    "start": "2026-11-19",
+    "end": "2026-12-16",
     "days": 28
   },
   "daily": [
-    {
-      "date": "2026-11-18",
-      "loads": 0
-    },
     {
       "date": "2026-11-19",
       "loads": 0
@@ -116,9 +112,13 @@
     {
       "date": "2026-12-15",
       "loads": 1
+    },
+    {
+      "date": "2026-12-16",
+      "loads": 1
     }
   ],
-  "total_loads": 1,
+  "total_loads": 2,
   "top_articles": [],
   "trending_articles": [],
   "sections": [],
@@ -126,8 +126,8 @@
     {
       "name": "Taiwan",
       "last_day": 1,
-      "last_7d": 1,
-      "last_28d": 1,
+      "last_7d": 2,
+      "last_28d": 2,
       "previous_28d": 0
     }
   ],
@@ -135,9 +135,9 @@
     {
       "name": "Desktop",
       "last_day": 1,
-      "last_7d": 1,
+      "last_7d": 2,
       "previous_7d": 0,
-      "last_28d": 1,
+      "last_28d": 2,
       "previous_28d": 0
     },
     {
