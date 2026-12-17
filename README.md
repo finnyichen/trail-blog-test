@@ -1,8 +1,7 @@
 ## Analytics
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
-<div align="right"><sub>Data through 2026-12-17 09:00 Asia/Taipei</sub></div>
-<div align="right"><sub>Service ended on 2026-12-15 19:03 Asia/Taipei. <a href="https://pk-blog-api.codemefinn.workers.dev/billing/subscribe?r=eyJ0IjoicmVzdWIiLCJzaXRlIjoic2l0ZV9JMThuTHY0TzBUU3kiLCJleHAiOjE4NjA1NDU1NDN9.fl7UE9krlj8F5Wv0E8Jp7EYDR38hcvrHsb-t1o0G1v4">Subscribe here</a></sub></div>
+<div align="right"><sub>Data through 2026-12-17 10:18 Asia/Taipei</sub></div>
 
 ### Site loads · last 28 days
 
@@ -12,9 +11,9 @@
    8 ┤                            
      ┤                            
    4 ┤                            
-     ┤                          ▄▄
+     ┤                         ▄▄ 
    0 ┴────────────────────────────
-      11/19                  12/16
+      11/20                  12/17
 
       0  -        Today so far
       1  new      Yesterday
@@ -33,7 +32,7 @@ avg 0.1/day · peak 1 on 12/15
 Mo
 Tu █
 We █
-Th
+Th ·
 Fr
 Sa
 Su
@@ -47,10 +46,10 @@ Less · ░ ▒ ▓ █ More
 <summary>Weekly loads (last 4 weeks)</summary>
 
 ```text
-11/19-11/25 ░░░░░░░░░░     0  -
-11/26-12/02 ░░░░░░░░░░     0  -
-12/03-12/09 ░░░░░░░░░░     0  -
-12/10-12/16 ██████████     2  new
+11/20-11/26 ░░░░░░░░░░     0  -
+11/27-12/03 ░░░░░░░░░░     0  -
+12/04-12/10 ░░░░░░░░░░     0  -
+12/11-12/17 ██████████     2  new
 ```
 
 </details>
@@ -59,7 +58,6 @@ Less · ░ ▒ ▓ █ More
 <summary>Daily loads (last 14 days)</summary>
 
 ```text
-12/03 Th ░░░░░░░░░░░░░░     0
 12/04 Fr ░░░░░░░░░░░░░░     0
 12/05 Sa ░░░░░░░░░░░░░░     0
 12/06 Su ░░░░░░░░░░░░░░     0
@@ -73,11 +71,12 @@ Less · ░ ▒ ▓ █ More
 12/14 Mo ░░░░░░░░░░░░░░     0
 12/15 Tu ██████████████     1
 12/16 We ██████████████     1
+12/17 Th ░░░░░░░░░░░░░░     0
 ```
 
 </details>
 
-### Sections · yesterday (12/16)
+### Sections · today so far (12/17)
 
 ```text
 (no section views)
@@ -101,10 +100,10 @@ Less · ░ ▒ ▓ █ More
 
 </details>
 
-### By country · yesterday (12/16)
+### By country · today so far (12/17)
 
 ```text
-████████     1 -        Taiwan
+(no visits)
 ```
 
 <details>
@@ -141,11 +140,10 @@ Less · ░ ▒ ▓ █ More
 
 </details>
 
-### Devices · yesterday (12/16)
+### Devices · today so far (12/17)
 
 ```text
-████████     1 -        100.0% Desktop
-░░░░░░░░     0 -          0.0% Mobile
+(no visits)
 ```
 
 <details>

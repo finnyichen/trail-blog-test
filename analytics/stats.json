@@ -1,14 +1,10 @@
 {
   "window": {
-    "start": "2026-11-19",
-    "end": "2026-12-16",
+    "start": "2026-11-20",
+    "end": "2026-12-17",
     "days": 28
   },
   "daily": [
-    {
-      "date": "2026-11-19",
-      "loads": 0
-    },
     {
       "date": "2026-11-20",
       "loads": 0
@@ -116,6 +112,10 @@
     {
       "date": "2026-12-16",
       "loads": 1
+    },
+    {
+      "date": "2026-12-17",
+      "loads": 0
     }
   ],
   "total_loads": 2,
@@ -125,7 +125,7 @@
   "countries": [
     {
       "name": "Taiwan",
-      "last_day": 1,
+      "last_day": 0,
       "last_7d": 2,
       "last_28d": 2,
       "previous_28d": 0
@@ -134,7 +134,7 @@
   "devices": [
     {
       "name": "Desktop",
-      "last_day": 1,
+      "last_day": 0,
       "last_7d": 2,
       "previous_7d": 0,
       "last_28d": 2,
